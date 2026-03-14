@@ -1,0 +1,45 @@
+# depslib dependency file v1.0
+1765698764 source:g:\szabist 1st semester\endlessrunner\main.cpp
+	<SFML/Graphics.hpp>
+	<vector>
+	<ctime>
+	<cstdlib>
+	<sstream>
+	<iomanip>
+
+1766163088 source:g:\my source codes\endlessrunner\main.cpp
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<vector>
+	<string>
+	<ctime>
+	<cstdlib>
+	<sstream>
+	<iomanip>
+	<memory>
+	<cmath>
+
+1767860731 source:g:\final game code\endlessrunner\main.cpp
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<vector>
+	<string>
+	<ctime>
+	<cstdlib>
+	<sstream>
+	<iomanip>
+	<memory>
+	<cmath>
+
+1767860731 source:g:\c++ final game code\endlessrunner\main.cpp
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<vector>
+	<string>
+	<ctime>
+	<cstdlib>
+	<sstream>
+	<iomanip>
+	<memory>
+	<cmath>
+
